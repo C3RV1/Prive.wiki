@@ -35,3 +35,28 @@ The login function takes 2 arguments:
 * password: str
 
 Logs in the instance as <userName> using <password> as password.
+
+### deleteUser
+The deleteUser function doesn't take any arguments.
+
+Deletes the user you are logged in to.
+
+### updateKeys
+The updateKeys function doesn't take any arguments.
+
+Generates a new pair of RSA Keys and updates them on the Prive Server.
+
+### logout
+The logout function doesn't take any arguments.
+
+If you are logged in, it logs you out of the account.
+
+### close
+The close function doesn't take any arguments.
+
+It closes the conection between the server and the PriveAPIInstance.
+
+### keepAlive
+The keepAlive function doesn't take any arguments.
+
+It sends a keepAlive message to the server. If the server doesn't receive a keepAlive message from the client in some amount of time (specified in the config.py server file), the timeout will expire and the server will close the connection with the client.
