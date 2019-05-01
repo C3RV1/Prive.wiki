@@ -1,6 +1,6 @@
 This article is about the PriveAPIInstance class of the PriveAPI Module in the PriveAPI Package.
 
-The PriveAPIInstance class is used to implement the client side of Prive. It needs the AutoKeepAlive class from the same file (PriveAPI.py). The error codes of the functions are listed in PriveAPI_ErrorCodes.py
+The PriveAPIInstance class is used to implement the client side of Prive. It needs the AutoKeepAlive class from the same module (PriveAPI). The error codes of the functions are listed in PriveAPI_ErrorCodes.py
 
 It has the following components:
 * Constructor
